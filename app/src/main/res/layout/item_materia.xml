@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp" app:cardCornerRadius="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/tvMateriaNombre"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Matemáticas"/>
+            <TextView
+                android:id="@+id/tvMateriaPorcentaje"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="78%"/>
+        </LinearLayout>
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/lpiMateria"
+            android:layout_width="match_parent" android:layout_height="10dp"
+            android:layout_marginTop="8dp"
+            app:trackThickness="10dp"
+            app:trackColor="#E5E7EB"
+            app:indicatorColor="?attr/colorPrimary"/>
+
+        <TextView
+            android:id="@+id/tvMateriaEtiqueta"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:textColor="#9CA3AF"
+            android:text="Excelente"/>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

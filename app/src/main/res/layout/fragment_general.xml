@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <!-- Progreso Global -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" app:cardCornerRadius="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp"
+                android:gravity="center_horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Progreso Global" android:textStyle="bold"
+                    android:textSize="16sp" android:layout_marginBottom="8dp"/>
+
+                <com.google.android.material.progressindicator.CircularProgressIndicator
+                    android:id="@+id/cpiGlobal"
+                    android:layout_width="160dp" android:layout_height="160dp"
+                    app:indicatorInset="0dp"
+                    app:indicatorSize="18dp"
+                    app:trackThickness="18dp"
+                    app:indicatorColor="?attr/colorPrimary"
+                    app:trackColor="#E5E7EB"/>
+
+                <TextView
+                    android:id="@+id/tvPorcentajeGlobal"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="--%" android:textStyle="bold"
+                    android:layout_marginTop="-110dp"/>
+
+                <Space android:layout_width="0dp" android:layout_height="110dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Nivel actual" android:textColor="#9CA3AF"/>
+
+                <TextView
+                    android:id="@+id/tvNivelActual"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="-" android:textStyle="bold"
+                    android:textColor="#F59E0B"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Línea de Niveles -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Línea de Niveles" android:textStyle="bold"
+                    android:textSize="16sp" android:layout_marginBottom="8dp"/>
+
+                <include android:id="@+id/rowBasico" layout="@layout/item_nivel_linea"/>
+                <include android:id="@+id/rowIntermedio" layout="@layout/item_nivel_linea"/>
+                <include android:id="@+id/rowAvanzado" layout="@layout/item_nivel_linea"/>
+                <include android:id="@+id/rowExperto" layout="@layout/item_nivel_linea"/>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>
